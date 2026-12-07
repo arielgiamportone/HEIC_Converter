@@ -168,6 +168,6 @@ st.markdown("---")
 st.markdown("""
 <div style='text-align: center'>
     <p>Desarrollado con ❤️ usando Streamlit | 
-    <a href='https://github.com/tu-usuario/heic-converter-app' target='_blank'>Ver en GitHub</a></p>
+    <a href='https://github.com/arielgiamportone/HEIC_Converter' target='_blank'>Ver en GitHub</a></p>
 </div>
 """, unsafe_allow_html=True)

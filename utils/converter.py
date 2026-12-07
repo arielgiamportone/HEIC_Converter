@@ -62,7 +62,7 @@ class HeicConverter:
                     save_kwargs['optimize'] = True
                 
                 # Guardar imagen convertida
-                imagen.save(output_path, self.output_format.upper(), **save_kwargs)
+                imagen.save(output_path, 'JPEG' if self.output_format == 'jpg' else 'PNG', **save_kwargs)
             
             # Eliminar archivo original si se solicita
             if self.delete_originals:
